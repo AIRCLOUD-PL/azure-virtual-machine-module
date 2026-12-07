@@ -287,8 +287,8 @@ resource "azurerm_windows_virtual_machine" "main" {
   vtpm_enabled        = var.vtpm_enabled
 
   # Windows Configuration
-  enable_automatic_updates = var.enable_automatic_updates
-  hotpatching_enabled      = var.hotpatching_enabled
+  automatic_updates_enabled = var.enable_automatic_updates
+  hotpatching_enabled       = var.hotpatching_enabled
 
   # Custom data
   custom_data = var.custom_data != null ? base64encode(var.custom_data) : null

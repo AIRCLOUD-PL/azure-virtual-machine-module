@@ -4,7 +4,7 @@
 
 # azure-virtual-machine-module
 
-**Azure Virtual Machine Terraform module — parameterised, azurerm 4.x, CI-validated.**
+**Azure Virtual Machine Terraform module — parameterised, azurerm 5.x, CI-validated.**
 
 [![CI](https://github.com/AIRCLOUD-PL/azure-virtual-machine-module/actions/workflows/ci.yml/badge.svg)](https://github.com/AIRCLOUD-PL/azure-virtual-machine-module/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -32,7 +32,7 @@ Pin the module to a release tag:
 
 ```hcl
 module "virtual_machine" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-virtual-machine-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-virtual-machine-module.git?ref=v2.0.0"
 
   # required inputs
   admin_username      = "..."
@@ -51,7 +51,7 @@ All inputs and outputs are listed in the generated reference below ([Inputs](#in
 
 ```hcl
 module "virtual_machine" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-virtual-machine-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-virtual-machine-module.git?ref=v2.0.0"
 
   name                = "vm-prod-westeu-001"
   location            = "westeurope"
@@ -81,7 +81,7 @@ module "virtual_machine" {
 
 ```hcl
 module "virtual_machine" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-virtual-machine-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-virtual-machine-module.git?ref=v2.0.0"
 
   # Naming
   name                = "vm-prod-westeu-001"
@@ -260,15 +260,15 @@ See [CHANGELOG.md](./CHANGELOG.md) for version history.
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.0 |
-| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | ~> 4.0 |
+| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | ~> 5.0 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
-| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | 4.81.0 |
+| ---- | ------- |
+| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | ~> 5.0 |
 
 ## Modules
 
@@ -277,7 +277,7 @@ No modules.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [azurerm_linux_virtual_machine.main](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/linux_virtual_machine) | resource |
 | [azurerm_managed_disk.data](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/managed_disk) | resource |
 | [azurerm_network_interface.main](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/network_interface) | resource |
@@ -304,7 +304,7 @@ No modules.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_admin_password"></a> [admin\_password](#input\_admin\_password) | Administrator password for the VM (required for Windows, optional for Linux) | `string` | `null` | no |
 | <a name="input_admin_ssh_public_key"></a> [admin\_ssh\_public\_key](#input\_admin\_ssh\_public\_key) | SSH public key for Linux VMs when password authentication is disabled | `string` | `null` | no |
 | <a name="input_admin_username"></a> [admin\_username](#input\_admin\_username) | Administrator username for the VM | `string` | n/a | yes |
@@ -375,7 +375,7 @@ No modules.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_admin_username"></a> [admin\_username](#output\_admin\_username) | Administrator username |
 | <a name="output_data_disk_ids"></a> [data\_disk\_ids](#output\_data\_disk\_ids) | IDs of attached data disks |
 | <a name="output_identity"></a> [identity](#output\_identity) | Managed identity block |
